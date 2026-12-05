@@ -6,10 +6,6 @@ RLSearch standardizes heterogeneous attributes, enriches entities with text-deri
 Prepare Data  →  Training  →  Inference
 ```
 
-1. **Prepare Data.** Each attribute is classified into one of seven semantic types: numeric, binary, ordinal, nominal, free text, datetime, or identifier. Numeric, binary, and ordinal attributes can serve as preference dimensions. Nominal attributes are used as categorical filters. Free-text attributes can provide supplementary information. An LLM proposes a transformation rule using an operator from a predefined whitelist. A validator checks the rule, and a deterministic executor applies it to the original values while preserving the raw data. The user confirms the result. Ambiguous cells are flagged for review. The user then selects a few standardized attributes as **Core** attributes and sets their preference directions. Rows with missing or invalid Core values are removed, which yields a core-cleaned pool. Existing text can be used directly. When text is unavailable, the system can generate review-like descriptions with an LLM. It extracts text-attribute scores and matches descriptions to structured records to build the enriched entity pool.
-2. **Training.** Core attributes define the base preference dimensions. Users can apply nominal filters and add up to three supplementary dimensions from non-Core structured attributes or text-derived scores. The selected dimensions are normalized to construct a candidate set. **EA** and **AA** are trained separately on that set.
-3. **Inference.** The user answers pairwise comparisons. The interface shows the question, entity descriptions, preference explanations, the I-Tree, and a final recommendation. EA and AA can be compared under controlled settings using the same candidate set and hidden utility vector.
-
 | Component | Path | Role |
 |-----------|------|------|
 | Backend | `Code/Back/pythonProject` | Algorithms, WebSocket, and preprocessing API |
