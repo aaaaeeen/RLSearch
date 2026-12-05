@@ -1,0 +1,39 @@
+# Dependencies
+**/node_modules/
+**/__pycache__/
+**/*.py[cod]
+**/.Python
+**/.venv/
+**/venv/
+**/env/
+
+# IDE / OS
+**/.idea/
+**/.vscode/
+**/.cursor/
+**/.cursor_checkpoints/
+**/.DS_Store
+**/Thumbs.db
+
+# Logs & caches
+**/*.log
+**/npm-debug.log*
+**/.cache/
+**/Code/Front/react-app/node_modules/
+**/Code/Front/node_modules/
+
+# Optional local env secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime data under input/newInput. Keep audi.csv and the Python sources.
+**/input/newInput/user_datasets/
+**/input/newInput/uploads_tmp/
+**/input/newInput/preprocess_runs/
+**/input/newInput/preprocess_tasks/
+**/input/newInput/training_runs/
+**/input/newInput/comparison_experiments/
+**/input/newInput/algorithm_input/
+**/input/newInput/dataset_profiles/
+**/input/newInput/_validation/

@@ -1,0 +1,40 @@
+{
+  "name": "find-your-favorite",
+  "version": "0.0.1",
+  "description": "",
+  "keywords": [],
+  "main": "src/index_test.js",
+  "homepage": ".",
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^1.2.16",
+    "@fortawesome/free-solid-svg-icons": "^5.8.0",
+    "@fortawesome/react-fontawesome": "^0.1.4",
+    "chart.js": "2.9.4",
+    "classnames": "2.2.6",
+    "d3": "^7.8.5",
+    "prettier": "^1.16.4",
+    "react": "16.7.0",
+    "react-chartjs-2": "2.11.1",
+    "react-dom": "16.7.0",
+    "react-redux": "6.0.0",
+    "react-scripts": "2.1.3",
+    "react-slick": "^0.23.2",
+    "react-vis": "^1.11.6",
+    "redux": "4.0.1",
+    "socket.io-client": "^4.7.2",
+    "three": "^0.102.1"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "start": "node scripts/run-react-scripts.js start",
+    "build": "node scripts/run-react-scripts.js build",
+    "test": "node scripts/run-react-scripts.js test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ]
+}

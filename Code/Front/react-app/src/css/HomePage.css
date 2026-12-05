@@ -1,0 +1,402 @@
+/* src/css/HomePage.css — Home overview (presentation only) */
+
+.home-overview {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+  box-sizing: border-box;
+}
+
+.home-overview__panel {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  padding: 36px 28px 32px;
+  text-align: center;
+}
+
+.home-overview__title {
+  margin: 0 0 12px;
+  font-size: 44px;
+  font-weight: 700;
+  color: #2f3337;
+  line-height: 1.25;
+}
+
+.home-overview__subtitle {
+  margin: 0 0 40px;
+  font-size: 18px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.home-overview__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  text-align: left;
+}
+
+.workflow-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  min-height: 392px; /* ~70% of 560 */
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+.workflow-card:hover,
+.workflow-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.workflow-card__header {
+  background: linear-gradient(90deg, #a1c4fd, #c2e9fb);
+  color: #2f3337;
+  min-height: 53px; /* ~70% of 76 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+}
+
+.workflow-card__header-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.workflow-card__header-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.workflow-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.workflow-card__module-sub {
+  margin: 0 0 2px;
+  font-size: 12px;
+  color: #667085;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.workflow-step {
+  /* background: #fff; */
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  padding: 8px 10px 10px;
+}
+
+.workflow-step__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.workflow-step__badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1890ff;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.workflow-step__title {
+  margin: 0 0 2px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #2f3337;
+}
+
+.workflow-step__desc {
+  margin: 0;
+  font-size: 11.5px;
+  color: #667085;
+  line-height: 1.4;
+}
+
+.workflow-illus {
+  /* background: #f3f9ff; */
+  border-radius: 8px;
+  border: 1px solid #e6f0fa;
+  padding: 6px 8px;
+  min-height: 67px; /* ~70% of 96 */
+  width: 75%;
+  max-width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Training card illustrations */
+.workflow-card--training .workflow-illus {
+  height: 130px;
+  min-height: 130px;
+}
+
+.workflow-illus--tall {
+  min-height: 84px; /* ~70% of 120 */
+}
+
+.workflow-illus svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.workflow-illus .choose-list {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Keep Inference step-1 chart height in line with the other two cards */
+.workflow-illus--choose {
+  height: 67px;
+  min-height: 67px;
+  max-height: 67px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.workflow-card__footer {
+  padding: 0 12px 12px;
+  background: #fafbfd;
+}
+
+.workflow-card__cta {
+  width: 100%;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.workflow-card__cta:hover {
+  background: linear-gradient(135deg, #64b5f6, #2196f3);
+}
+
+.return-result-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 2px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #eaf8ef;
+  border: 1px solid #c6e9d2;
+}
+
+.return-result-banner__icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #52c41a;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.return-result-banner__title {
+  margin: 0 0 2px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #1a5f3a;
+}
+
+.return-result-banner__desc {
+  margin: 0;
+  font-size: 11px;
+  color: #3d7a55;
+  line-height: 1.35;
+}
+
+/* Choose-list illustration */
+.choose-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.choose-list__row {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  gap: 4px;
+  background: #fff;
+  border: 1px solid #dde8f4;
+  border-radius: 5px;
+  padding: 3px 6px;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+.choose-list__id {
+  font-weight: 700;
+  color: #2f3337;
+}
+
+.choose-list__text {
+  color: #667085;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.choose-list__btn {
+  border: 1.5px solid #1890ff;
+  color: #1890ff;
+  background: #fff;
+  border-radius: 5px;
+  padding: 1px 7px;
+  font-size: 10px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+@media (max-width: 1023px) {
+  .home-overview__title {
+    font-size: 36px;
+  }
+
+  .home-overview__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-card {
+    min-height: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .home-overview__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-overview {
+    padding: 16px 12px 28px;
+  }
+
+  .home-overview__panel {
+    padding: 24px 14px 20px;
+  }
+
+  .home-overview__title {
+    font-size: 28px;
+  }
+
+  .home-overview__subtitle {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .workflow-card__header-title {
+    font-size: 22px;
+  }
+}
+
+/* Legacy selectors — other pages historically relied on these global
+   button/h1 rules (via Welcome importing this file). Keep unchanged. */
+.containerr {
+  width: 900px;
+  height: 220px;
+  max-width: 1200px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+button {
+  width: 200px;
+  height: 50px;
+  padding: 12px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  background-color: #007BFF;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:active {
+  background-color: #004494;
+}
+
+/* Home CTA must win over the legacy global button rule above */
+.home-overview .workflow-card__cta {
+  width: 100%;
+  height: 34px;
+  padding: 0 12px;
+}
